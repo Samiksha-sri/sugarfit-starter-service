@@ -29,7 +29,9 @@ java -version
 mvn -version
 ````
 ### Clone the repository
-
+````
+git clone https://github.com/Samiksha-sri/sugarfit-starter-service.git
+````
 ### Build the project
 ````
 mvn spring-boot:run
